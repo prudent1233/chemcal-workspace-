@@ -1,0 +1,18 @@
+{
+  "id": "./",
+  "name": "Chemical Workspace",
+  "short_name": "Chem Workspace",
+  "description": "Chemical engineering workstation: calculators, formula reference, notes, flashcards, PDF library and CAD sketchpad.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0e1719",
+  "theme_color": "#0b7a75",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
